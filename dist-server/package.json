@@ -1,0 +1,13 @@
+{
+  "name": "rest-express-server",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "dependencies": {
+    "better-sqlite3": "^12.2.0",
+    "drizzle-orm": "^0.39.1",
+    "express": "^4.21.2",
+    "zod": "^3.24.2",
+    "zod-validation-error": "^3.4.0"
+  }
+}
