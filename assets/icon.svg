@@ -1,0 +1,28 @@
+<svg width="256" height="256" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+  <rect width="256" height="256" fill="#2563eb" rx="32"/>
+  <g fill="white">
+    <!-- Building icon -->
+    <rect x="60" y="100" width="40" height="120" rx="4"/>
+    <rect x="120" y="80" width="40" height="140" rx="4"/>
+    <rect x="180" y="110" width="40" height="110" rx="4"/>
+    
+    <!-- Windows -->
+    <rect x="68" y="110" width="8" height="8" fill="#2563eb"/>
+    <rect x="84" y="110" width="8" height="8" fill="#2563eb"/>
+    <rect x="68" y="130" width="8" height="8" fill="#2563eb"/>
+    <rect x="84" y="130" width="8" height="8" fill="#2563eb"/>
+    
+    <rect x="128" y="90" width="8" height="8" fill="#2563eb"/>
+    <rect x="144" y="90" width="8" height="8" fill="#2563eb"/>
+    <rect x="128" y="110" width="8" height="8" fill="#2563eb"/>
+    <rect x="144" y="110" width="8" height="8" fill="#2563eb"/>
+    
+    <rect x="188" y="120" width="8" height="8" fill="#2563eb"/>
+    <rect x="204" y="120" width="8" height="8" fill="#2563eb"/>
+    <rect x="188" y="140" width="8" height="8" fill="#2563eb"/>
+    <rect x="204" y="140" width="8" height="8" fill="#2563eb"/>
+    
+    <!-- Center Arabic text approximation -->
+    <text x="128" y="50" text-anchor="middle" font-family="serif" font-size="16" font-weight="bold">المدینه</text>
+  </g>
+</svg>
